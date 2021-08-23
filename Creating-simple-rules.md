@@ -9,7 +9,7 @@ Using one or the other is a matter of choice and business domain.
 
 That said, decision tables are more visual, and thus, may be more suited to business users.
 
-## Simple Expression Language (EL) Rule
+## Simple Expression Language (EL) Rules
 A simple EL rule consists of four clauses, each is explained below. An example of a simple rule is documented below, which decides if a student has passed a course or not.
 
 ```
