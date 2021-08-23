@@ -16,75 +16,64 @@ To learn more about Javascript Expression Language please click [this link.](htt
 
 If the conditions listed in the various columns evaluate as `true`, then the table can specify the properties to set. If the column name for a table column doesn't match incoming object properties, then it is taken as a value to set by the rules engine, if the other columns evaluate to `true`.
 
-`Reason` is a special column name, and the rules engine uses it to add reasons for the rules listed in the column.
+`Reason` is a special column name, and the rules engine uses it to add reasons for the rules listed in the column. The combination of these reasons can explain the reasoning behind the rules engine making the decision it did, in natural language. It helps in human understanding of the rules engine decisions which is very important both from a logical and audit perspective.
 
 The image below demonstrates a simple decision table, which will help illustrate these concepts.
 
 <p align="center"><img width="858" height="498" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/gpaDecisionTable.png"></p>
 
+This decision table expects an incoming object called *Student* which will contain *Name* and *GPA* as arrays. An example incoming object, which matches this format, is shown below
 
+```
+"objects": [{
+	"description": "Student - Passes",
+	"name": "Student",
+	"data": {"Name":["Jake Smith"], "GPA":["3.6"]}
+}]
+```
 
-The conditions inside the decision table can use variables instead of hard-coded values. For example, the same rule as above but developed using variables would be written as following in Monkruls Expression Language
+The first column in the decision table checks the GPA. The column name is Student.GPA. `$` is a special short-form notation in decision tables. It expands to the column name. So `$[0]` expands to `Student.GPA[0]`, as the column name is Student.GPA. In the object shown above `Student.GPA[0]` is equal to `3.6`. So the conditions listed under this column, check various GPA limits.
+
+If the column name doesn't match any incoming properties, then it implies the rules engine should set this property if the conditions listed in other columns are `true`. Thus, this decision table sets a new property called `Student.Outcome` which is set to either `Fail`, `Pass` or `Distinction` depending on the incoming object and the rules listed in the table.
+
+The conditions inside the decision table can use variables instead of hard-coded values. For example, the rule for Distinction could be written as following in Monkruls Expression Language
+
+<p align="center"><img width="858" height="123" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/decisionTableVariables.png"></p>
+
+When written in this format, `MinimumGPAForDistinction` is a variable, whose value would be supplied independently of the Decision Table, and can be changed later. A variable is provided to the rules engine by enclosing its name between the `{{` and `}}` symbols. Variable names can have spaces, though it is not encouraged. 
+
+## Adding Decision Tables using IDE
+In the IDE a new rule can be added by clicking the Decision icon. The figure below shows a simple Decision Table being added to the IDE.
+
+<p align="center"><img width="1016" height="489" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/decisionTableAdded.png"></p>
+
+Once it has been added, double click the Decision icon to define the table.
+
+## Adding Decision Tables manually
+To manually add the decision tables, save them as a CSV from some other editor, for example, Excel. The CSV can be imported directly into the IDE by using the `Load` button in the decision table editor. Alternatively, the CSV can be pasted into the package, under the rules bundle section. Remember to add `csv://` scheme to identify that it is in a CSV format. The figure below illustrates the same decision table embedded manually into a complete rules package.
 
 ```
 {
-    "condition": "Student.GPA[0] >= {{MinimumPassingGPA}} && Student.GPA[0] <= {{MaximumPossibleGPA}}",
-    "do": "Student.Outcome='Pass'",
-    "else_do": "Student.Outcome='Fail'",
-    "reason": "Not able to meet the GPA requirements for graduation."
+	"rule_bundles": [{
+		"name": "GPADecision",
+		"rules": [{
+			"decisiontable": "csv://Student.GPA,Student.Outcome,Reason\r\n$[0]>=3.5,Distinction,GPA Less than 3.5 means no distinction\r\n2.0<=$[0] && $[0]<3.5,Pass,GPA More between 2.0 to 3.5 for Pass grade\r\n$[0]<2.0,Fail,GPA More than 2.0 needed to pass"
+		}]
+	}],
+	"functions": [],
+	"data": [],
+	"rule_parameters": [],
+	"outputs": [{
+		"name": "Student",
+		"output": "output"
+	}],
+	"objects": [{
+		"description": "Student - Passes",
+		"name": "Student",
+		"data": {"Name":["Jake Smith"], "GPA":["3.6"]}
+	}]
 }
 ```
 
-When written in this format, `MinimumPassingGPA` and `MaximumPossibleGPA` are variables, whose values would be supplied independently of the rule, and can be changed later. A variable is provided to the rules engine by enclosing its name between the `{{` and `}}` symbols. Variable names can have spaces, though it is not encouraged. 
-
-**Do clause**  
-The `do` clause specifies what the engine should do if the condition is evaluated as `true`. Typically, one would modify the value of the incoming object to indicate that it passed evaluation from the rules. The original object itself can be used, or an empty collator object can be provided to collate such rule results.
-
-**Else Do clause**  
-The `else_do` clause specifies what the engine should do if the condition is evaluated as `false`. Typically, one would modify the value of the incoming object to indicate that it passed evaluation from the rules. The original object itself can be used, or an empty collator object can be provided to collate such rule results.
-
-
-**Reason clause**  
-The reason clause is used to document why the rule exists, and what the operator should be informed if the rule fails. This is an important clause, as it helps explain why the rules engine made the decision it made. All failed reasons are later documented and returned as output, at the end of the rules run. 
-
-The combination of these reasons can explain in natural language the reasoning behind the rules engine making the decision it did. It helps in human understanding of the rules engine decisions which is very important both from a logical and audit perspective.
-
-## Adding rules using IDE
-In the IDE a new rule can be added by clicking the rules icon. The figure below shows a simple rule being added to the IDE.
-
-<p align="center"><img width="1000" height="670" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/EmptyRule.png"></p>
-
-Once it has been added, double click the rule to define its various clauses, i.e. conditions, do, else_do and reason. See the figure below for the same rule as above, defined using the IDE.
-
-<p align="center"><img width="1000" height="670" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/FilledRule.png"></p>
-
 ## Rule Dependencies
-Monkruls supports adding rule dependencies. If the rules are being developed manually, then the order in which they are listed, is the evaluation order. 
-
-For example, in the following rules declarations, the rule `CompareDegree` is evaluated first, and then the rule `MeetsGradRequirements` is evaluated since they are listed in that order. 
-
-Do note, if the rules have interdependencies, the rules engine can take care of those regardless of the order they are run in, as the engine can figure out if a latter rule affects the internal state which requires previous rules to be evaluated again.
-
-```
-[
-    {
-        "name": "CompareDegree",
-	"condition": "caseInsensitiveIsNotEqual(Degree,'fail')",
-        "do": ["object.meets_gpa = 1","object.degree=Degree"],
-        "else_do": ["object.meets_gpa = 0","object.degree=Degree"],
-        "reason": "Degree shows failed, most probably GPA issue."
-    },
-    {
-        "name": "MeetsGradRequirements",
-	"condition": "object.meets_gpa",
-        "do": "object.meets_grad = 1",
-        "else_do": "object.meets_grad = 0",
-        "reason": "One of the graduation conditions above was not met."
-    }
-]
-```
-
-In the IDE the same can be achieved by connecting the rules using arrows. For example, in the figure below, `Rule1` will be evaluated before `Rule2`.
-
-<p align="center"><img width="420" height="244" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/ruleDependencies.png"></p>
-
+For a decision table, the rules are evaluated in the order they are listed in the decision table.
