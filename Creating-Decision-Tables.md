@@ -36,7 +36,13 @@ The first column in the decision table checks the GPA. The column name is Studen
 
 If the column name doesn't match any incoming properties, then it implies the rules engine should set this property if the conditions listed in other columns are `true`. Thus, this decision table sets a new property called `Student.Outcome` which is set to either `Fail`, `Pass` or `Distinction` depending on the incoming object and the rules listed in the table.
 
-The conditions inside the decision table can use variables instead of hard-coded values. For example, the rule for Distinction could be written as following in Monkruls Expression Language
+It is also possible to code the value to set as a result of conditions evaluating to `true`, by listing the property name in parenthesis in the column name. This is better illustrated below.
+
+<p align="center"><img width="882" height="209" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/decisionTableAlternateOutput.png"></p>
+
+Both this table and the original table perform the same actions, which is set `Student.Outcome` depending on the rules coded into the table. Which notation to use, depends on what is easier to maintain and understand by the business users.
+
+The conditions inside the decision table can use variables instead of hard-coded values. For example, the row for Distinction could be written as following in Monkruls Expression Language
 
 <p align="center"><img width="858" height="123" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/decisionTableVariables.png"></p>
 
