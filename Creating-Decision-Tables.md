@@ -32,7 +32,7 @@ This decision table expects an incoming object called *Student* which will conta
 }]
 ```
 
-The first column in the decision table checks the GPA. The column name is Student.GPA. `$` is a special short-form notation in decision tables. It expands to the column name. So `$[0]` expands to `Student.GPA[0]`, as the column name is Student.GPA. In the object shown above `Student.GPA[0]` is equal to `3.6`. So the conditions listed under this column, check various GPA limits.
+The first column in the decision table checks the GPA. The column name is `Student.GPA`. `$` is a special short-form notation in decision tables. It expands to the column name. So `$[0]` expands to `Student.GPA[0]`, as the column name is Student.GPA. In the object shown above `Student.GPA[0]` is equal to `3.6`. So the conditions listed under this column, check various GPA limits.
 
 If the column name doesn't match any incoming properties, then it implies the rules engine should set this property if the conditions listed in other columns are `true`. Thus, this decision table sets a new property called `Student.Outcome` which is set to either `Fail`, `Pass` or `Distinction` depending on the incoming object and the rules listed in the table.
 
