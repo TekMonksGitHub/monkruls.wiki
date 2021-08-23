@@ -16,7 +16,10 @@ The decision table can be coded within the IDE using the Monkruls Expression Lan
 Alternatively, the decision table can be developed in any external Spreadsheet software, for example, Excel. Save the sheet as CSV and then click the `Load` button in the Decision Table editor to import the CSV directly into the IDE.
 
 ## Step 2 - Define the test objects
-The decision table will usually operate over incoming data, i.e. Objects. The IDE allows defining test objects for decision tables in two ways. The first is to define test objects by clicking the `Test Object` icon and adding them to the project. The test objects can be in JSON or CSV format. The format to use depends on the rules coded into the decision tables themselves. Usually, JSON would be preferred.
+The decision table will usually operate over incoming data, i.e. Objects. The IDE allows defining test objects for decision tables in two ways. The first is to define test objects by clicking the `Test Object` icon <img width="73" height="60" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/testObject.png"> and adding them to the project. Double click the added Test Object node in the project diagram to define the object. The test objects can be in JSON or CSV format. The format to use depends on the rules coded into the decision tables themselves. Usually, JSON would be preferred.
+
+<p align="center"><img width="302" height="242" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/typePicker.png"></p>
+
 
 The image below displays a test object - defining a student object in JSON that gets an output of "Distinction" for the decision table listed above.
 
