@@ -24,7 +24,7 @@ rules
    ---- monkruls
 ```
 
-**Step 6** Change directory to the Monkshu directory and run `mklink.bat/mklink.sh` depending on whether you are on Windows or Linux to link monkruls to run under Monkshu. You must be admin on windows for this command to work.
+**Step 6** Change directory to the Monkshu directory and run `mklink.bat/mklink.sh` depending on whether you are on Windows or Linux to link monkruls to run under Monkshu. You must be an admin on windows for this command to work.
 ```
 cd monkshu
 [*nix] bash ./mklink.sh monkruls
@@ -37,13 +37,15 @@ cd monkshu
  
 # HA Setup
 
-**Step 1** Follow the same steps as above for multiple nodes
+**Step 1** Follow the same steps as above, for installing two or more Monkruls API nodes - steps 1 to 7.
 
 **Step 2** A load balancer must be added in front to balance the Monkruls nodes. We have tested NGINX as the HTTP balancer - using the instructions on this URL - https://nginx.org/en/docs/http/load_balancing.html
 
-The diagram below illustrates the two HA patterns for the Monkruls.
+The diagram below illustrates the HA installation pattern for the Monkruls.
 
-![Monkruls HA Patterns](https://raw.githubusercontent.com/TekMonksGitHub/raw/master/ASB%20HA%20Patterns.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/HAMonkruls.svg">
+</p>
 
 ***
  
