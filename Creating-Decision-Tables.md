@@ -22,7 +22,7 @@ The image below demonstrates a simple decision table, which will help illustrate
 
 <p align="center"><img width="858" height="498" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/gpaDecisionTable.png"></p>
 
-This decision table expects an incoming object called *Student* which will contain *Name* and *GPA* as arrays. An example incoming object, which matches this format, is shown below
+This decision table expects an incoming object called *Student* which will contain *Name* and *GPA* as arrays. An example incoming object, which matches this format, is shown below.
 
 ```
 "objects": [{
@@ -31,6 +31,8 @@ This decision table expects an incoming object called *Student* which will conta
 	"data": {"Name":["Jake Smith"], "GPA":["3.6"]}
 }]
 ```
+
+As you can see, the format for the input objects really depends on what the rules expect. The Monkruls engine is flexible and does not impose any particular format. This allows for complete freedom and flexibility to rule developers to define their input models, based on their business domains.
 
 The first column in the decision table checks the GPA. The column name is `Student.GPA`. `$` is a special short-form notation in decision tables. It expands to the column name. So `$[0]` expands to `Student.GPA[0]`, as the column name is Student.GPA. In the object shown above `Student.GPA[0]` is equal to `3.6`. So the conditions listed under this column, check various GPA limits.
 
