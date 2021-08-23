@@ -63,7 +63,9 @@ Once it has been added, double click the rule to define its various clauses, i.e
 ## Rule Dependencies
 Monkruls supports adding rule dependencies. If the rules are being developed manually, then the order in which they are listed, is the evaluation order. 
 
-For example, in the following rules declarations, the rule `CompareDegree` is evaluated first, and then the rule `MeetsGradRequirements` is evaluated since they are listed in that order. If the rules have interdependencies, the rules engine can take care of those regardless of the order they are run in, as the engine can figure out if a latter rule affects the internal state which requires previous rules to be evaluated again.
+For example, in the following rules declarations, the rule `CompareDegree` is evaluated first, and then the rule `MeetsGradRequirements` is evaluated since they are listed in that order. 
+
+Do note, if the rules have interdependencies, the rules engine can take care of those regardless of the order they are run in, as the engine can figure out if a latter rule affects the internal state which requires previous rules to be evaluated again.
 
 ```
 [
