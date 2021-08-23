@@ -1,5 +1,8 @@
-Welcome to the Monkruls wiki!
-===
+<h1 align="center"> Welcome to the Monkruls wiki!</h1>
+<p align="center"><img src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/logo.png"></p>
+
+***
+
 Monkruls is a lightweight, full-featured, extensible rules engine, built ground up for high performance, and ease of use.
 
 
