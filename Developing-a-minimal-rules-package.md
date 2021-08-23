@@ -1,4 +1,4 @@
-Minimal Rules Package
+Minimal Rules Package - End to End 
 ==
 This section will discuss developing a minimal rules package and take it through the entire lifecycle of developing the rules, testing them inside the IDE via simulating the rules, publishing them to a rules server, and finally calling the rules as a REST API on the server.
 
