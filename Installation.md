@@ -13,7 +13,8 @@ Windows: install.sh.bat
 ```
  
 ## Setup Monkruls as an API Server
-**The following steps are optional and only required to run Monkruls under Monkshu as an API based rules server **
+
+**The following steps are optional and only required to run Monkruls under Monkshu as an API based rules server**
 
 **Step 5** For an API-based interface to the rules engine, download the Monkshu framework from https://github.com/TekMonksGitHub/monkshu/releases. Please use the latest release. Unzip Monkshu and Monkruls releases under the same parent folder. For example 
 
