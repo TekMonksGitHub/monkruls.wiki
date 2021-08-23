@@ -27,7 +27,7 @@ The image below displays a test object - defining a student object in JSON that 
 
 The second way is to define the test object on the Decision Table editor itself. There is a second sheet inside the Decision Table editor called "Objects". This tab can be right-clicked to change its name to match the object the decision table is operating on. This obviously, is limited to testing decision tables that operate on single incoming objects and can accept data in CSV format. However, it makes quick testing quite easy.
 
-The image below displays a test object - defining the same student object in CSV format, that gets an output of "Pass" for the decision table listed above.
+The image below displays a test object - defining the same student object in CSV format, that gets an output of "Pass" for the decision table listed above. Notice how the tab has been renamed to "Student" as that is what the decision table is expecting.
 
 <p align="center"><img width="1022" height="662" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/studentObjectCSV.png"></p>
 
