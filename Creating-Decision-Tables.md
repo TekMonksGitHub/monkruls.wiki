@@ -75,11 +75,7 @@ To manually add the decision tables, save them as a CSV from some other editor, 
 		"name": "Student",
 		"output": "output"
 	}],
-	"objects": [{
-		"description": "Student - Passes",
-		"name": "Student",
-		"data": {"Name":["Jake Smith"], "GPA":["3.6"]}
-	}]
+	"objects": []
 }
 ```
 
