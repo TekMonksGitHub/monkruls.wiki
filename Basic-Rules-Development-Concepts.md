@@ -52,7 +52,7 @@ The same model inside the IDE
 
 And the associated decision table
 
-<p align="center"><img width="1032px" height="667px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleModelDecision.png"></p>
+<p align="center"><img width="1032px" height="667px" border="1" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleModelDecision.png"></p>
 
   
 We will discuss this rules package in more detail under the "Developing a minimal rules package" example.
