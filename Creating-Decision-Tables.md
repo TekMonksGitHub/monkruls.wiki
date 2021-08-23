@@ -84,4 +84,8 @@ To manually add the decision tables, save them as a CSV from some other editor, 
 ```
 
 ## Rule Dependencies
-For a decision table, the rules are evaluated in the order they are listed in the decision table.
+In a decision table, the rules are evaluated in the order they are listed in the decision table. For example, in the given table, the student will be evaluated for Distinction first, then for the passing grade, and finally for failure.
+
+<p align="center"><img width="858" height="498" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/gpaDecisionTable.png"></p>
+
+Do note, if the rules have interdependencies, the rules engine can take care of those regardless of the order they are run in, as the engine can figure out if a latter rule affects the internal state which requires previous rules to be evaluated again.  
