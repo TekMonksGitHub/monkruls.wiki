@@ -1,4 +1,5 @@
-# Basic Installation
+Basic Installation
+===
 
 **Step 1** Download node.js runtime from https://nodejs.org/en/download/. The latest LTS version is required.
 
@@ -35,7 +36,8 @@ cd monkshu
 
 ***
  
-# HA Setup
+HA Setup
+===
 
 **Step 1** Follow the same steps as above, for installing two or more Monkruls API nodes - steps 1 to 7.
 
