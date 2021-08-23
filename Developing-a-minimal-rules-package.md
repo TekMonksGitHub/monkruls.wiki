@@ -1,6 +1,6 @@
 Minimal Rules Package
 ==
-This section will discuss developing a minimal rules package.
+This section will discuss developing a minimal rules package and take it through the entire lifecycle of developing the rules, testing them inside the IDE via simulating the rules, publishing them to a rules server, and finally calling the rules as a REST API on the server.
 
 ## Objective
 Create a simple rules package which given a student object, that contains the student's name and GPA will decide one of the following
