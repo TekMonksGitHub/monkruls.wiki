@@ -59,3 +59,32 @@ In the IDE a new rule can be added by clicking the rules icon. The figure below 
 Once it has been added, double click the rule to define its various clauses, i.e. conditions, do, else_do and reason. See the figure below for the same rule as above, defined using the IDE.
 
 <p align="center"><img width="1000" height="670" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/FilledRule.png"></p>
+
+## Rule Dependencies
+Monkruls supports adding rule dependencies. If the rules are being developed manually, then the order in which they are listed, is the evaluation order. 
+
+For example, in the following rules declarations, the rule `CompareDegree` is evaluated first, and then the rule `MeetsGradRequirements` is evaluated since they are listed in that order. If the rules have interdependencies, the rules engine can take care of those regardless of the order they are run in, as the engine can figure out if a latter rule affects the internal state which requires previous rules to be evaluated again.
+
+```
+[
+    {
+        "name": "CompareDegree",
+	"condition": "caseInsensitiveIsNotEqual(Degree,'fail')",
+        "do": ["object.meets_gpa = 1","object.degree=Degree"],
+        "else_do": ["object.meets_gpa = 0","object.degree=Degree"],
+        "reason": "Degree shows failed, most probably GPA issue."
+    },
+    {
+        "name": "MeetsGradRequirements",
+	"condition": "object.meets_gpa",
+        "do": "object.meets_grad = 1",
+        "else_do": "object.meets_grad = 0",
+        "reason": "One of the graduation conditions above was not met."
+    }
+]
+```
+
+In the IDE the same can be achieved by connecting the rules using arrows. For example, in the figure below, Rule1 will be evaluated before Rule2.
+
+<p align="center"><img width="420" height="244" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/ruleDependencies.png"></p>
+
