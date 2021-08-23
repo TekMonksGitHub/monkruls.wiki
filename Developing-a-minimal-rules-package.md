@@ -156,3 +156,7 @@ The output from the rules engine for this rule would be as below. The rules pack
 ```
 
 The `rulsResult` property contains the incoming objects, plus two special objects `$failed_rules` which lists rules which failed to match the input, and `$failed_reasons` which contains the reasons why these rules failed. These may be useful to analyze the output of the rules engine.
+
+The figure below shows an illustration of calling the published rules API from [Talend API Tester](https://chrome.google.com/webstore/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm?hl=en) chrome extension.
+
+<p align="center"><img width="1278px" height="722px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/APITesting.png"></p>
