@@ -1,4 +1,4 @@
-Basic Installation!
+Basic Installation
 ===
 
 **Step 1** Download node.js runtime from https://nodejs.org/en/download/. The latest LTS version is required.
@@ -12,8 +12,8 @@ Windows: install.sh.bat
 *nix: bash ./install.sh.bat
 ```
  
-
-### The following steps are optional and only required to run Monkruls under Monkshu as an API based rules server 
+## Setup Monkruls as an API Server
+**The following steps are optional and only required to run Monkruls under Monkshu as an API based rules server **
 
 **Step 5** For an API-based interface to the rules engine, download the Monkshu framework from https://github.com/TekMonksGitHub/monkshu/releases. Please use the latest release. Unzip Monkshu and Monkruls releases under the same parent folder. For example 
 
