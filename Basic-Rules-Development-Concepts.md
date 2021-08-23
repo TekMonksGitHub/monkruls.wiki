@@ -45,5 +45,14 @@ The following is an example of a minimal rules package
 	}]
 }
 ```
+
+The same model inside the IDE
+
+<p align="center"><img width="1032px" height="667px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleModel.png"></p>
+
+And the associated decision table
+
+<p align="center"><img width="1032px" height="667px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleModelDecision.png"></p>
+
   
 We will discuss this rules package in more detail under the "Developing a minimal rules package" example.
