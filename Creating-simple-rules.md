@@ -84,7 +84,7 @@ For example, in the following rules declarations, the rule `CompareDegree` is ev
 ]
 ```
 
-In the IDE the same can be achieved by connecting the rules using arrows. For example, in the figure below, Rule1 will be evaluated before Rule2.
+In the IDE the same can be achieved by connecting the rules using arrows. For example, in the figure below, `Rule1` will be evaluated before `Rule2`.
 
 <p align="center"><img width="420" height="244" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/ruleDependencies.png"></p>
 
