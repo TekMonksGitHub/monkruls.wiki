@@ -32,7 +32,7 @@ This decision table expects an incoming object called *Student* which will conta
 }]
 ```
 
-As you can see, the format for the input objects really depends on what the rules expect. The Monkruls engine is flexible and does not impose any particular format. This allows for complete freedom and flexibility to rule developers to define their input models, based on their business domains.
+The format for the input objects really depends on what the rules expect. The Monkruls engine is flexible and does not impose any particular format. This allows for complete freedom and flexibility to rule developers to define their input models, based on their business domains.
 
 The first column in the decision table checks the GPA. The column name is `Student.GPA`. `$` is a special short-form notation in decision tables. It expands to the column name. So `$[0]` expands to `Student.GPA[0]`, as the column name is Student.GPA. In the object shown above `Student.GPA[0]` is equal to `3.6`. So the conditions listed under this column, check various GPA limits.
 
