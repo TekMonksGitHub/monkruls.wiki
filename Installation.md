@@ -1,4 +1,4 @@
-Basic Installation
+Basic Installation!
 ===
 
 **Step 1** Download node.js runtime from https://nodejs.org/en/download/. The latest LTS version is required.
