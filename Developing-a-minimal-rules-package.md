@@ -159,4 +159,4 @@ The `rulsResult` property contains the incoming objects, plus two special object
 
 The figure below shows an illustration of calling the published rules API from [Talend API Tester](https://chrome.google.com/webstore/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm?hl=en) chrome extension.
 
-<p align="center"><img width="1278px" height="722px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/APITesting.png"></p>
+<p align="center"><img width="639px" height="361px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/APITesting.png"></p>
