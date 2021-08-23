@@ -3,7 +3,7 @@
 
 ***
 
-Monkruls is a lightweight, full-featured, extensible rules engine, built ground up for high performance, and ease of use.
+Monkruls is a lightweight, full-featured, extensible, business rules engine, built ground up for high performance, and ease of use.
 
 
 * It is designed to be lightweight
