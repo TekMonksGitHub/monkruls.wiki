@@ -18,5 +18,32 @@ In the Monkruls IDE, each of these can be added to the rules package by clicking
 
 Once added, double-clicking the icon will allow customizing the properties of the node. 
 
-<p align="center"><img src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/ideToolbar.png"></p>
+<p align="center"><img width="81px" height="624px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/ideToolbar.png"></p>
 
+A minimal rules package will contain one or more rules, inside a rules bundle, and at least one object and one output.
+
+The following is an example of a minimal rules package
+```
+{
+	"rule_bundles": [{
+		"name": "GPADecision",
+		"rules": [{
+			"decisiontable": "csv://Student.GPA,Student.Outcome,Reason\r\n$[0]>=3.5,Distinction,GPA Less than 3.5 means no distinction\r\n2.0<=$[0] && $[0]<3.5,Pass,GPA More between 2.0 to 3.5 for Pass grade\r\n$[0]<2.0,Fail,GPA More than 2.0 needed to pass"
+		}]
+	}],
+	"functions": [],
+	"data": [],
+	"rule_parameters": [],
+	"outputs": [{
+		"name": "Student",
+		"output": "output"
+	}],
+	"objects": [{
+		"description": "Student - Passes",
+		"name": "Student",
+		"data": "csv://Name,GPA\r\nJake Smith,3.3"
+	}]
+}
+```
+  
+We will discuss this rules package in more detail under the "Developing a minimal rules package" example.
