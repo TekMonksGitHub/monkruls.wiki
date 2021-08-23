@@ -43,7 +43,7 @@ cd monkshu
 
 The diagram below illustrates the two HA patterns for the Monkruls.
 
-![ASB HA Patterns](https://raw.githubusercontent.com/TekMonksGitHub/raw/master/ASB%20HA%20Patterns.png)
+![Monkruls HA Patterns](https://raw.githubusercontent.com/TekMonksGitHub/raw/master/ASB%20HA%20Patterns.png)
 
 ***
  
