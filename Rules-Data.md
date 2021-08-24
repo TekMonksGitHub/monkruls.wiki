@@ -153,3 +153,5 @@ Manually the same Javascript-based data can be defined inside the rules package 
     "simulations": []
 }
 ```
+
+Please note, using SQL queries or APIs which take a long time to run, can impact the performance of the rules engine. One should be careful about having the rules engine run such integrations inside it, rather than extracting the providing such data in CSV format to the rules engine. 
