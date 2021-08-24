@@ -63,3 +63,16 @@ RiskTable: {
    NartualRisks: ["Earthquakes", "Tsunamis", "Hurricanes", "Volcanos"]
 }
 ```
+
+
+**JSON Data**  
+The data can also be input as simple JSON data. The IDE allows a choice to define the data as a JSON object. 
+
+<p align="center"><img width="302px" height="242px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/typePicker.png"></p>
+
+In manual mode, the same can be achieved by defining the data inline as a JSON object. The IDE includes a full validating JSON/Javascript editor which can be used to define data and test objects in JSON format. The image below illustrates defining such a data object.
+
+<p align="center"><img width="1032px" height="692px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/dataInJSONEditor.png"></p>
+
+
+
