@@ -11,12 +11,50 @@ In the IDE a new variable can be added by clicking the variables icon <img width
 <p>&nbsp;</p>
 <p align="center"><img width="1048" height="679" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/variableAdded.png"></p>
 
-The name of the variable can be changed by right-clicking the node and renaming it. See below for an illustration.
+The description of the variable can be changed by right-clicking the node and renaming it. See below for an illustration.
   
   
 <p>&nbsp;</p>
 <p align="center"><img width="302" height="242" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/renameVariable.png"></p>
 
 
+Double click the variable node in the IDE diagram to edit the properties of the variable and define it further. The image below shows the properties dialog when a variable is double-clicked in the IDE.
+
+<p align="center"><img width="905" height="598" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/variableProperties.png"></p>
+
+## Adding variables manually
+To manually add the variables, add them to the `rule_parameters` section of the rules package JSON file. This property is an array that contains the variables the rules package will be utilizing. The figure below illustrates a variable embedded manually into a complete rules package. 
+
+```
+{
+	"rule_bundles": [{
+		"name": "GPADecision",
+		"rules": [{
+			"decisiontable": "csv://Student.GPA,Student.Outcome,Reason\r\n$[0]>={{MinimumGPAForDistinction}},Distinction,GPA Less than 3.5 means no distinction\r\n2.0<=$[0] && $[0]<{{MinimumGPAForDistinction}},Pass,GPA More between 2.0 to 3.5 for Pass grade\r\n$[0]<2.0,Fail,GPA More than 2.0 needed to pass"
+		}]
+	}],
+	"functions": [],
+	"data": [],
+	"rule_parameters": [{
+		"name": "MinimumGPAForDistinction", 
+		"value":"3.5", 
+		"helptext":"Minimum GPA for a distinction"
+	}],
+	"outputs": [{
+		"name": "Student",
+		"output": "output"
+	}],
+	"objects": []
+}
+```
+
+## Variable Properties
+The different properties are
+
+* Variable Name - This is the name used inside rule EL conditions for the value of this variable. The variable is embedded into the rule expression language using `{{VariableName}}` where `VariableName` is the name selected in this property.
+
+* Variable Value - This is the value of the variable. It can be changed later.
+
+* Variable Description - This is descriptive text describing the purpose of this variable. It helps business users figure out the purpose of this variable later, to help them update its value.
 
 
