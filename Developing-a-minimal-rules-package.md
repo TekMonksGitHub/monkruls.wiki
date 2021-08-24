@@ -26,25 +26,25 @@ Steps
 The following diagram highlights the IDE at this stage
 <p align="center"><img width="699px" height="499px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleModel.png"></p>
 
-**Step 3** Double click the `Decision 1` decision table to edit it. Add the rules as shown below. Remember to click the ✔ icon, in the top left, to save the properties.
+**Step 3** Double click the `Decision 1` decision table to edit it. Add the rules as shown below. Remember to click the <img width="30px" height="25px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/tickIcon.png"> icon, in the top right corner, to save the properties.
 
 <p align="center"><img width="1032px" height="667px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleModelDecision.png"></p>
 
 These rules correspond to the rules we need for this simple rules package. The rules themselves are developed in the `Expression Language` rules language discussed more under the "Simple Rules" section.
 
-**Step 4** Double click the `Student - Distinction` node. Select `CSV` as the type for the node. Add the data to the spreadsheet as shown below. Remember to click the ✔ icon, in the top left, to save the properties.
+**Step 4** Double click the `Student - Distinction` node. Select `CSV` as the type for the node. Add the data to the spreadsheet as shown below. Remember to click the <img width="30px" height="25px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/tickIcon.png"> icon, in the top left, to save the properties.
 
 <p align="center"><img width="865px" height="435px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleTestObject.png"></p>
 
 This simulates a student who should be assigned `Distinction` as the output by the rules engine.
 
-**Step 5** Double click the `Output 1` node. Define the `Output Name` property as `Output` and the `Internal Object Name` property as `Student`. This declares the output object we want from the rules engine. Remember to click the ✔ icon, in the top left, to save the properties.
+**Step 5** Double click the `Output 1` node. Define the `Output Name` property as `Output` and the `Internal Object Name` property as `Student`. This declares the output object we want from the rules engine. Remember to click the <img width="30px" height="25px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/tickIcon.png"> icon, in the top left, to save the properties.
 
 <p align="center"><img width="891px" height="499px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simpleOutput.png"></p>
 
 ## Testing the rules package
 **Step 1 Creating the simulation.**  
-Click on the `Simulate` icon to add a simulation. By default, it will be named `Simulation 1`. Double click the simulation node in the diagram to open the simulation designer. Once open, drag `Student - Distinction` to the `Objects to Simulate` column. Remember to click the ✔ icon, in the top left, to save the properties. See below for an illustration.
+Click on the `Simulate` icon to add a simulation. By default, it will be named `Simulation 1`. Double click the simulation node in the diagram to open the simulation designer. Once open, drag `Student - Distinction` to the `Objects to Simulate` column. Remember to click the <img width="30px" height="25px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/tickIcon.png"> icon, in the top left, to save the properties. See below for an illustration.
 
 <p align="center"><img width="903px" height="600px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simulationDrag.png"></p>
 
