@@ -14,3 +14,5 @@ Either way, the publish dialog will open. Fill in the following
 Once these are filled, click the Publish button. After the rules are published, you should see a message "Published Successfully" as shown below.
 
 <p align="center"><img width="1031px" height="687px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/published.png"></p>
+
+This rules package can now be called as a REST API following the instructions on this page.
