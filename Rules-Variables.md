@@ -57,4 +57,11 @@ The different properties are
 
 * **Variable Description** - This is descriptive text describing the purpose of this variable. It helps business users figure out the purpose of this variable later, to help them update its value.
 
+## Modifying Variables
+
+Variables can be modified by changing their values in the Rules Package and republishing the package. 
+
+Alternatively, the business users can also change the value of a variable by editing it from the Monkruls business dashboard. 
+
+<p align="center"><img width="723" height="384" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/modifyVariables.png"></p>
 
