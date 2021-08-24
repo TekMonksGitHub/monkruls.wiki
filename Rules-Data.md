@@ -46,7 +46,7 @@ This table will be represented internally as the following object
 }
 ```
 
-**CSV Tables**
+**CSV Tables**  
 A CSV table is simply a collection of an object and its values, as an array. The internal representation of a CSV table is an array of `<data name>.<column name>`. To illustrate this better, consider the CSV table shown below, as shown its name is `RiskTable`
 
 <p align="center"><img width="856px" height="428px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/dataCSVTable.png"></p>
