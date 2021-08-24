@@ -111,4 +111,13 @@ Manually the same data can be defined inside the rules package as follows, in JS
 **Javascript Data**  
 Another very useful way to define data is as a Javascript data object. Monkruls allows calling any function, including custom functions, and embedding their results as the value of the data object. This is very useful, for example, if we want to call external APIs or run SQL queries on databases to get their results as the data for our rules engine.
 
-This allows integrating any external system which can support files, APIs, or databases as sources for the rules engine data.
+This allows integrating an external system that can support files, APIs, or databases as the sources for the rules engine data.
+
+To use the Javascript data type option select `JSON/Javascript` as the type, when first double-clicking the data node in the diagram inside IDE.
+
+<p align="center"><img width="302px" height="242px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/typePicker.png"></p>
+
+For example, the following illustrates defining a data object as an SQL query call on a MySQL database. This example utilizes the additional Enterprise Integration Pack for the Monkruls engine. 
+
+
+<p align="center"><img width="1032px" height="692px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/sqlQueryObject.png"></p>
