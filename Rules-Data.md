@@ -1,0 +1,54 @@
+Adding Rules Data
+===
+
+Data is a core concept for the rules engine. The rules engine uses data to process the rules on the incoming objects. Data can be organized as lookup tables or any other data needed by the rules engine. The rules engine will refresh the data for each new run of the rules package.
+
+Rules engine uses Data and input Objects to make decisions. Data should not change dynamically, it represents static business information required by the rules engine to make decisions. 
+
+## Types of data
+
+Monkruls can ingest data in various formats. These are
+
+**Lookup Tables**  
+A lookup table is usually a two-column matrix of items and their values. An example of a lookup table could be the employment status of an individual and its weightage in calculating their credit score. 
+
+<p align="center"><img width="856px" height="428px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/lookuptableExample.png"></p>
+
+A lookup table can be indicated as such by clicking the checkbox named `Is Lookup table` in the IDE. 
+
+Manually a CSV can be identified as a lookup table by appending it with the scheme `csvlookuptable://` in the rules JSON package. An example of this is shown below, using the same table as shown above.
+
+```
+{
+    "rule_bundles": [],
+    "functions": [],
+    "data": [
+        {
+            "name": "Data1",
+            "data": "csvlookuptable://Employment Type,Weightage\r\nFull Time,5.0\r\nPart Time,3.0\r\nUnemployed,0.5\r\nHome Worker,2.0"
+        }
+    ],
+    "rule_parameters": [],
+    "outputs": [],
+    "objects": [],
+    "simulations": []
+}
+```
+
+**CSV Tables**
+A CSV table is simply a collection of an object and its values, as an array. The internal representation of a CSV table is an array of `<data name>.<column name>`. To illustrate this better, consider the CSV table shown below, as shown its name is `RiskTable`
+
+<p align="center"><img width="856px" height="428px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/dataCSVTable.png"></p>
+
+The values inside the table are as below
+
+<p align="center"><img width="856px" height="428px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/dataCSVTableOpened.png"></p>
+
+This table will be represented internally as the following object
+
+```
+RiskTable: {
+   FinancialRisks: ["CreditRisk", "EmploymentRisk", "LegalRisk", "OtherRisk"],
+   NartualRisks: ["Earthquakes", "Tsunamis", "Hurricanes", "Volcanos"]
+}
+```
