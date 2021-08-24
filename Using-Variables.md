@@ -51,10 +51,10 @@ To manually add the variables, add them to the `rule_parameters` section of the 
 ## Variable Properties
 The different properties are
 
-* Variable Name - This is the name used inside rule EL conditions for the value of this variable. The variable is embedded into the rule expression language using `{{VariableName}}` where `VariableName` is the name selected in this property.
+* **Variable Name** - This is the name used inside rule EL conditions for the value of this variable. The variable is embedded into the rule expression language using `{{VariableName}}` where `VariableName` is the name selected in this property.
 
-* Variable Value - This is the value of the variable. It can be changed later.
+* **Variable Value** - This is the value of the variable. It can be changed later.
 
-* Variable Description - This is descriptive text describing the purpose of this variable. It helps business users figure out the purpose of this variable later, to help them update its value.
+* **Variable Description** - This is descriptive text describing the purpose of this variable. It helps business users figure out the purpose of this variable later, to help them update its value.
 
 
