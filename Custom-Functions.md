@@ -50,7 +50,7 @@ Decision table comparing the average of grades of a student to make a decision, 
 
 ## Defining a custom function in the IDE
 
-A custom function can be added to the project by clicking the `Function` icon <img width="26" height="30" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/functionIcon.png">. This adds a custom function node into the rules package. To add the code for the custom function double click the node which should open up a syntax-aware code editor to write the logic for the custom function.
+A custom function can be added to the project by clicking the `Function` icon <img width="56" height="60" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/functionIcon.png">. This adds a custom function node into the rules package. To add the code for the custom function double click the node which should open up a syntax-aware code editor to write the logic for the custom function.
 
 For example, the figure below shows adding in the `average` custom function. Remember to click the <img width="30px" height="25px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/tickIcon.png"> icon, in the top right, to save the properties.
 
