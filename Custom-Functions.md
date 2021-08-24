@@ -150,3 +150,5 @@ The following additional custom function packages are available from TekMonks, e
 * Excel Package - Most Excel functions
 * Financial Package - Useful for the financial industry
 * Statistics Package - Various Statistical Functions
+* Database Connectivity Package - Functions for running queries on various databases like MySQL, PostgreSQL, MariaDB, Oracle.
+* API Connectivity Package - Functions for REST APIs.
