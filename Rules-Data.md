@@ -35,6 +35,17 @@ Manually a CSV can be identified as a lookup table by appending it with the sche
 }
 ```
 
+This table will be represented internally as the following object
+
+```
+"Employment Type": {
+    "Full Time": 5.0,
+    "Part Time:" 3.0,
+    "Unemployed": 0.5,
+    "Home Worker": 2.0
+}
+```
+
 **CSV Tables**
 A CSV table is simply a collection of an object and its values, as an array. The internal representation of a CSV table is an array of `<data name>.<column name>`. To illustrate this better, consider the CSV table shown below, as shown its name is `RiskTable`
 
