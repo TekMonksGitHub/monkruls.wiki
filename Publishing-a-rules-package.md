@@ -15,4 +15,4 @@ Once these are filled, click the Publish button. After the rules are published, 
 
 <p align="center"><img width="1031px" height="687px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/published.png"></p>
 
-This rules package can now be called as a REST API following the instructions on this page.
+This rules package can now be called as a REST API following the instructions on [this](https://github.com/TekMonksGitHub/monkruls/wiki/Rules-Package-REST-API) page.
