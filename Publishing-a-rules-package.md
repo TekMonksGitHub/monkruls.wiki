@@ -1,7 +1,7 @@
 Publishing
 ===
 
-To publish this package to a rules server, please click the `Publish` icon <img width="56px" height="60px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/publishIcon.png"> on the left sidebar, or click the `Save` button, enter the name and then click `Save to the server`. To find the `Publish` icon on the sidebar you may need to scroll the sidebar using your mouse wheel to the bottom.
+To publish this package to a rules server, please click the `Publish` icon <img width="56px" height="60px" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/publishIcon.png"> on the left sidebar, or click the `Save` button, enter the name and then click `Save to the server`. To find the `Publish` icon on the sidebar you may need to scroll the sidebar using your mouse wheel to the bottom.
 
 Either way, the publish dialog will open. Fill in the following
 * Server - This is the server's IP or hostname. 
