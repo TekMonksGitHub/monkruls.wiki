@@ -1,7 +1,7 @@
 Sending Input to the rules engine
 ===
 
-The rules engine accepts input in the form of rules Objects. The objects can be defined in JSON, CSV or Javascript. The most common way to send input data to the rules engine is as an API call with the objects embedded in either JSON or CSV format.
+The rules engine accepts input in the form of rules Objects. The objects can be defined in JSON, CSV, or Javascript. The most common way to send input data to the rules engine is as an API call with the objects embedded in either JSON or CSV format.
 
 This section covers defining rules objects, first for testing, via the `Test Object` parameter in the IDE or the `Objects` parameter manually, and later as part of an API call, as input to the rules engine.
 
@@ -68,7 +68,7 @@ Student: {
 }
 ```
 
-**Javascript Data**  
+**Javascript Objects**  
 Another very useful way to define the input is as a Javascript object. Monkruls allows calling any function, including custom functions, and embedding their results as the value of the object. For example, if we want to call external APIs or run SQL queries on databases to get their results as the input object for our rules engine.
 
 This allows integrating an external system that can support files, APIs, or databases as the sources for the rules engine input data.
@@ -116,7 +116,7 @@ Manually the same Javascript-based data can be defined inside the rules package 
 
 Please note, using SQL queries or APIs which take a long time to run, can impact the performance of the rules engine. One should be careful about having the rules engine run such integrations inside it, rather than extracting the providing such data as input in CSV or JSON format to the rules engine. 
 
-**API calls embedding input objects** 
+**REST API Objects** 
  
 This is the most common means of sending input to the rules engine. The API calls to the rules can (and should) embed the input data on which the engine has to perform processing. 
 
