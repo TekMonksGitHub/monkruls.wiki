@@ -9,7 +9,7 @@ This section covers defining rules objects, first for testing, via the `Test Obj
 
 Monkruls can ingest input objects in various formats. These are `CSV Tables`, `JSON Objects`, `Javascript Objects`, and the most important, `REST API Objects`.
 
-**CSV Tables**  
+### CSV Tables  
 A CSV table is simply a collection of an object and its values, as an array. The internal representation of a CSV table is an array of `<data name>.<column name>`. To illustrate this better, consider the CSV table shown below, as shown its name is `StudentTable`
 
 <p align="center"><img width="1022px" height="662px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/studentObjectCSV.png"></p>
@@ -24,7 +24,7 @@ Student: {
 ```
 
 
-**JSON Object**  
+### JSON Objects   
 The input objects can also be input as simple JSON data. The IDE allows a choice to define the object as a JSON object. 
 
 <p align="center"><img width="302px" height="242px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/typePicker.png"></p>
@@ -68,7 +68,7 @@ Student: {
 }
 ```
 
-**Javascript Objects**  
+### Javascript Objects    
 Another very useful way to define the input is as a Javascript object. Monkruls allows calling any function, including custom functions, and embedding their results as the value of the object. For example, if we want to call external APIs or run SQL queries on databases to get their results as the input object for our rules engine.
 
 This allows integrating an external system that can support files, APIs, or databases as the sources for the rules engine input data.
@@ -84,10 +84,10 @@ For example, the following illustrates defining a data object as an SQL query ca
 
 The resulting object's internal format will be similar to the format for CSV tables. 
 
-SQL Table
+**SQL Table**
 <p align="center"><img width="327px" height="50px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/studentSQLTable.png"></p>
 
-Internal object format
+**Internal object format**
 ```
 Student: {
    Name: ["Jake Smith"],
@@ -116,7 +116,7 @@ Manually the same Javascript-based data can be defined inside the rules package 
 
 Please note, using SQL queries or APIs which take a long time to run, can impact the performance of the rules engine. One should be careful about having the rules engine run such integrations inside it, rather than extracting the providing such data as input in CSV or JSON format to the rules engine. 
 
-**REST API Objects** 
+### REST API Objects   
  
 This is the most common means of sending input to the rules engine. The API calls to the rules can (and should) embed the input data on which the engine has to perform processing. 
 
