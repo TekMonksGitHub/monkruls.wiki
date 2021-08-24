@@ -6,4 +6,4 @@ They can also be used to develop an EL grammar that is customized for business u
 
 All rules engine artifacts, simple rules, decision tables, objects, and data definitions support Expression Language functions.
 
-TekMonks also provides custom function packs, which are domain-dependent and help with ease of development of business rules, for that domain.
+TekMonks also provides custom function packs, which are domain-dependent and help with ease of development of business rules, for their domain.
