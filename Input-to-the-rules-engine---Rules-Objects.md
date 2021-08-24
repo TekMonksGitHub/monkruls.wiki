@@ -7,7 +7,7 @@ This section covers defining rules objects, first for testing, via the `Test Obj
 
 ## Types of objects
 
-Monkruls can ingest input objects in various formats. These are
+Monkruls can ingest input objects in various formats. These are `CSV Tables`, `JSON Objects`, `Javascript Objects`, and the most important, `REST API Objects`.
 
 **CSV Tables**  
 A CSV table is simply a collection of an object and its values, as an array. The internal representation of a CSV table is an array of `<data name>.<column name>`. To illustrate this better, consider the CSV table shown below, as shown its name is `StudentTable`
@@ -114,4 +114,81 @@ Manually the same Javascript-based data can be defined inside the rules package 
 }
 ```
 
-Please note, using SQL queries or APIs which take a long time to run, can impact the performance of the rules engine. One should be careful about having the rules engine run such integrations inside it, rather than extracting the providing such data in CSV format to the rules engine. 
+Please note, using SQL queries or APIs which take a long time to run, can impact the performance of the rules engine. One should be careful about having the rules engine run such integrations inside it, rather than extracting the providing such data as input in CSV or JSON format to the rules engine. 
+
+**API calls embedding input objects** 
+ 
+This is the most common means of sending input to the rules engine. The API calls to the rules can (and should) embed the input data on which the engine has to perform processing. 
+
+For example, if the API endpoint is `http://127.0.0.1:9090/apps/monkruls/gpaRules`, then one example of an incoming REST message, which embeds the input object, could be as illustrated below
+
+```
+{
+  "name":"gpaRules",
+  "objects": [{
+		"description": "Student - Passes",
+		"name": "Student",
+		"data": {"Name":["Jake Smith"], "GPA":["3.3"]}
+	}]
+}
+```
+
+The name identifies the rules package to run. The objects declare the input objects on which to run the rules, **in JSON format**.
+
+The output from the rules engine for this rule would be as below. The results property contains the output objects we requested from the rules engine. When called as a REST API, the rules engine always echos back the input, along with a `rulsResult` object containing the final results. This helps in auditing the results.
+
+```
+{
+	"result": true,
+	"rulsResult": {
+		"objects": {
+			"Student": {
+				"Name": ["Jake Smith"],
+				"GPA": ["3.3"],
+				"Outcome": "Pass"
+			},
+			"$failed_rules": [{
+				"bundleName": "Decision1",
+				"rule": {
+					"condition": "(Student.GPA[0]>=3.5)",
+					"do": "[Student.Outcome=\"Distinction\"]",
+					"reason": "GPA Less than 3.5 means no distinction"
+				},
+				"index": 0
+			}, {
+				"bundleName": "Decision1",
+				"rule": {
+					"condition": "(Student.GPA[0]<2.0)",
+					"do": "[Student.Outcome=\"Fail\"]",
+					"reason": "GPA More than 2.0 needed to pass"
+				},
+				"index": 2
+			}],
+			"$failed_reasons": [{
+				"reason": "GPA Less than 3.5 means no distinction"
+			}, {
+				"reason": "GPA More than 2.0 needed to pass"
+			}],
+			"$runtime": 11
+		},
+		"results": {
+			"Output": {
+				"Name": ["Jake Smith"],
+				"GPA": ["3.3"],
+				"Outcome": "Pass"
+			}
+		}
+	},
+	"name": "gpaRules",
+	"objects": [{
+		"description": "Student - Passes",
+		"name": "Student",
+		"data": {
+			"Name": ["Jake Smith"],
+			"GPA": ["3.3"]
+		}
+	}]
+}
+```
+
+The `rulsResult` property contains the incoming objects, plus two special objects `$failed_rules` which lists rules which failed to match the input, and `$failed_reasons` which contains the reasons why these rules failed.
