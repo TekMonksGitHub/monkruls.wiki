@@ -121,3 +121,35 @@ For example, the following illustrates defining a data object as an SQL query ca
 
 
 <p align="center"><img width="1032px" height="692px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/sqlQueryObject.png"></p>
+
+The resulting object's internal format will be similar to the format for CSV tables. 
+
+SQL Table
+<p align="center"><img width="156px" height="98px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/sqlTable.png"></p>
+
+Internal object format
+```
+RiskTable: {
+   FinancialRisks: ["CreditRisk", "EmploymentRisk", "LegalRisk", "OtherRisk"],
+   NartualRisks: ["Earthquakes", "Tsunamis", "Hurricanes", "Volcanos"]
+}
+```
+
+Manually the same Javascript-based data can be defined inside the rules package as follows, in embedded Javascript format
+
+```
+{
+    "rule_bundles": [],
+    "functions": [],
+    "data": [
+        {
+            "name": "SQLData",
+            "data": "runSQLQuery('mysql_driver','RiskDB','SELECT * FROM RisksTable;')"
+        }
+    ],
+    "rule_parameters": [],
+    "outputs": [],
+    "objects": [],
+    "simulations": []
+}
+```
