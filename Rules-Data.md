@@ -74,5 +74,41 @@ In manual mode, the same can be achieved by defining the data inline as a JSON o
 
 <p align="center"><img width="1032px" height="692px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/dataInJSONEditor.png"></p>
 
+Manually the same data can be defined inside the rules package as follows, in JSON format
 
+```
+{
+    "rule_bundles": [],
+    "functions": [],
+    "data": [
+        {
+            "name": "RiskTable",
+            "data": {
+                "RiskTable": {
+                    "FinancialRisks": [
+                        "CreditRisk",
+                        "EmploymentRisk",
+                        "LegalRisk",
+                        "OtherRisk"
+                    ],
+                    "NaturalRisks": [
+                        "Earthquakes",
+                        "Tsunamis",
+                        "Hurricanes",
+                        "Volcanos"
+                    ]
+                }
+            }
+        }
+    ],
+    "rule_parameters": [],
+    "outputs": [],
+    "objects": [],
+    "simulations": []
+}
+```
 
+**Javascript Data**  
+Another very useful way to define data is as a Javascript data object. Monkruls allows calling any function, including custom functions, and embedding their results as the value of the data object. This is very useful, for example, if we want to call external APIs or run SQL queries on databases to get their results as the data for our rules engine.
+
+This allows integrating any external system which can support files, APIs, or databases as sources for the rules engine data.
