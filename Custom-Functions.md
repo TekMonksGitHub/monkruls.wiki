@@ -142,3 +142,11 @@ Returns an array returning sub-elements of the given array which match the given
 
 **valueOf**  
 Returns the scalar value of the given property inside the given array or object or the value of the global property with the same name. Called as `valueOf(property_name, object)`.
+
+
+## Additional Custom Function Packages
+The following additional custom function packages are available from TekMonks, either as part of the Enterprise subscription or as add-on modules.
+
+* Excel Package - Most Excel functions
+* Financial Package - Useful for the financial industry
+* Statistics Package - Various Statistical Functions
