@@ -51,8 +51,9 @@ The conditions inside the decision table can use variables instead of hard-coded
 When written in this format, `MinimumGPAForDistinction` is a variable, whose value would be supplied independently of the Decision Table, and can be changed later. A variable is provided to the rules engine by enclosing its name between the `{{` and `}}` symbols. Variable names can have spaces, though it is not encouraged. 
 
 ## Adding Decision Tables using IDE
-In the IDE a new rule can be added by clicking the Decision icon. The figure below shows a simple Decision Table being added to the IDE.
+In the IDE a new rule can be added by clicking the Decision icon <img width="61" height="70" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/decisionIcon.png">. The figure below shows a simple Decision Table being added to the IDE.
 
+<p>&nbsp;</p>
 <p align="center"><img width="1016" height="489" src="https://github.com/TekMonksGitHub/raw/raw/master/monkruls/decisionTableAdded.png"></p>
 
 Once it has been added, double click the Decision icon to define the table.
