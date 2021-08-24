@@ -117,28 +117,28 @@ It is also important to not name two functions the same, else one will overwrite
 Monkruls ships with some prebuilt core functions, as part of its Expression Language. These are documented below.
 
 **intersect**  
-Returns the intersection of the given arrays, arguments should be array1, array2, ..., array_n
+Returns the intersection of the given arrays, arguments should be array1, array2, ..., array_n. Called as `intersect(array1, array2, ..., array_n)`.
 
 **intersect_size**  
-Intersects the given arrays, and returns the size of the intersection array. Arguments should be array1, array2, ..., array_n
+Intersects the given arrays, and returns the size of the intersection array. Arguments should be array1, array2, ..., array_n. Called as `intersect_size(array1, array2, ..., array_n)`.
 
 **union**  
-Returns the union of the given arrays. Arguments should be array1, array2, ..., array_n
+Returns the union of the given arrays. Arguments should be array1, array2, ..., array_n. Called as `union(array1, array2, ..., array_n)`.
 
 **union_size**  
-Returns the size of the union of the given arrays. Arguments should be array1, array2, ..., array_n
+Returns the size of the union of the given arrays. Arguments should be array1, array2, ..., array_n. Called as `union_size(array1, array2, ..., array_n)`.
 
 **object_sum**  
-Sums the given object, where each key's value is a numerical value. If the key's value is non-numeric then it assumes it is zero. The two params are - `object` this is the first param and it is the object to use, `keys` this is the second param and is an array of the object's keys to sum. If the second param is skipped, then all the keys of the object are used for calculating the sum.
+Sums the given object, where each key's value is a numerical value. If the key's value is non-numeric then it assumes it is zero. The two params are - `object` this is the first param and it is the object to use, `keys` this is the second param and is an array of the object's keys to sum. If the second param is skipped, then all the keys of the object are used for calculating the sum. Called as `object_sum(object, keys_to_sum_as_an_array)`.
 
 **sum**  
-Sums the given arguments, the caller should call sum(numer1, number2, ..., number_n)
+Sums the given arguments, the caller should call as `sum(numer1, number2, ..., number_n)`.
 
 **count**  
-Returns the number of elements inside the given array
+Returns the number of elements inside the given array. Called as `count(array)`.
 
 **match_pattern**  
-Returns an array returning sub-elements of the given array which match the given pattern. Called as, match_pattern(array, pattern).
+Returns an array returning sub-elements of the given array which match the given pattern. Called as, `match_pattern(array, pattern)`.
 
 **valueOf**  
-Returns the scalar value of the given property inside the given array or object or the value of the global property with the same name. Called as valueOf(property_name, object).
+Returns the scalar value of the given property inside the given array or object or the value of the global property with the same name. Called as `valueOf(property_name, object)`.
