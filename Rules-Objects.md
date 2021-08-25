@@ -7,7 +7,7 @@ This section covers defining rules objects, first for testing, via the `Test Obj
 
 ## Test Objects in the IDE
 
-The Monkruls IDE allows adding Test Objects to the project by clicking the <img width="78px" height="70px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/testObjectIcon.png"> icon.
+The Monkruls IDE allows adding Test Objects to the project by clicking the <img width="78px" height="70px" src="https://github.com/TekMonksGitHub/raw/blob/master/monkruls/testObjectIcon.png"> icon.
 
 These objects are not sent as input to a deployed rules package. They are only used for testing - either via (simulation scenarios)[https://github.com/TekMonksGitHub/monkruls/wiki/Running-Simulations] or as additional input to [Decision tables for testing](https://github.com/TekMonksGitHub/monkruls/wiki/Testing-Decision-Tables).
 
