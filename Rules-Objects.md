@@ -3,7 +3,13 @@ Sending Input to the rules engine
 
 The rules engine accepts input in the form of rules Objects. The objects can be defined in JSON, CSV, or Javascript. The most common way to send input data to the rules engine is as an API call with the objects embedded in either JSON or CSV format.
 
-This section covers defining rules objects, first for testing, via the `Test Object` parameter in the IDE or the `Objects` parameter manually, and later as part of an API call, as input to the rules engine.
+This section covers defining rules objects, first for testing, via the `Test Object` node in the IDE or the `Objects` parameter manually, and later as part of an API call, as input to the rules engine.
+
+## Test Objects in the IDE
+
+The Monkruls IDE allows adding Test Objects to the project by clicking the <img width="78px" height="70px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/tickIcon.png"> icon.
+
+These objects are not sent as input to a deployed rules package. They are only used for testing - either via (simulation scenarios)[https://github.com/TekMonksGitHub/monkruls/wiki/Running-Simulations] or as additional input to [Decision tables for testing](https://github.com/TekMonksGitHub/monkruls/wiki/Testing-Decision-Tables).
 
 ## Types of objects
 
