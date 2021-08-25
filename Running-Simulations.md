@@ -33,7 +33,7 @@ Remember to click the <img width="30px" height="25px" src="https://raw.githubuse
 
 <p align="center"><img width="903px" height="600px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simulationDrag.png"></p>
 
-**Step 2 Running the simulation.**
+**Step 2 Running the simulation.**  
 Double click the `Simulation 1` icon to reopen it. Once it is open, click on the `Simulate` button to run the simulation. The output window should now display the result, which is that the student passed with a distinction. The output is shown below.
 
 <p align="center"><img width="903px" height="600px" src="https://raw.githubusercontent.com/TekMonksGitHub/raw/master/monkruls/simulationCompleted.png"></p>
