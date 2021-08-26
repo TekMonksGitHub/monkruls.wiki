@@ -3,7 +3,7 @@ Basic Installation
 
 **Step 1** Download node.js runtime from https://nodejs.org/en/download/. The latest LTS version is required.
 
-**Step 2** Download the latest release from https://github.com/TekMonksGitHub/monkruls/releases
+**Step 2** Acquire the latest release of Monkruls and download it.
 
 **Step 3** Install the required node modules using the command, after expanding the release's ZIP file
 
