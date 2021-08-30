@@ -25,7 +25,7 @@ The object to execute the rules onto. This object must match the format for whic
 ## HTTP Header
 Monkruls uses the HTTP header `x-api-key` for passing in the API key. You should be able to ascertain the key for the Rules server from your rules server administrator.
 
-For example, in the examples discussed before, the API endpoint will be `http://127.0.0.1:9090/apps/monkruls/gpaRules`.
+For example, in the examples discussed before, the API endpoint will be `http://127.0.0.1:9090/apps/monkruls/runrules`.
 
 
 ## REST Message Format
