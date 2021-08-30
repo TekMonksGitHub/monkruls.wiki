@@ -1,7 +1,7 @@
 Dependency Management
 ===
 
-Monkruls supports adding dependencies between rules execution. The following types of dependencies can be created
+Monkruls supports adding dependencies between rule executions. The following types of dependencies can be created
 
 * Between simple rules
 * Inside the decision table itself
