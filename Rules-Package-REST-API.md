@@ -9,14 +9,12 @@ The API can be called by using the following information
 ## API Endpoint
 This is the URL of the REST API. It is usually in the following format
 ```
-http[s]://[IP or hostname of the rules server]:[port usually 9090]/apps/monkruls/[rules package name]
+http[s]://[IP or hostname of the rules server]:[port usually 9090]/apps/monkruls/runrules
 ```
 
 The `[IP or hostname of the rules server]` is the IP address or the hostname of the rules server.
 
 The endpoint port is usually 9090. 
-
-The `[rules package name]` is the name with which the rules package was published.
 
 ## REST Verb
 The Monkruls API server uses POST commands for calling the APIs.
@@ -48,7 +46,7 @@ One example of an incoming REST message could be
 }
 ```
 
-As discussed, the `name` identifies the rules package to run. The `objects` declare the input objects on which to run the rules. 
+The `name` parameter is important and identifies the rules package to run. The `objects` declare the input objects on which to run the rules. 
 
 ## REST Response Format  
 
