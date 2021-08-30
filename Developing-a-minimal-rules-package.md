@@ -77,12 +77,12 @@ Once these are filled, click the Publish button. After the rules are published, 
 
 The API can be called by using the following information
 
-* API Endpoint - http[s]://[IP or hostname of the rules server]:[port usually 9090]/apps/monkruls/[rules package name]
+* API Endpoint - http[s]://[IP or hostname of the rules server]:[port usually 9090]/apps/monkruls/runrules
 * REST Verb - POST
 * REST Input - The object to execute the rules onto. This object must match the format in which the rules are coded for.
 * HTTP Header - x-api-key - The API key for the rules engine. You should be able to ascertain this from your rules server administrator.
 
-For example, in the images shown above the API endpoint will be `http://127.0.0.1:9090/apps/monkruls/gpaRules`.
+For example, in the images shown above the API endpoint will be `http://127.0.0.1:9090/apps/monkruls/runrules`.
 
 One example of an incoming REST message could be
 
